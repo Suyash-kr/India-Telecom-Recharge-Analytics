@@ -1,0 +1,66 @@
+operator,plan_name,plan_type,current_price,validity_days,daily_data_gb,total_data_gb,scenario,hike_assumption_percent,scenario_price,scenario_cost_per_day,scenario_cost_per_gb
+Jio,Entry 2GB total,Unlimited voice,189,28,0,2,Current,0,189,6.75,94.5
+Jio,Entry 2GB total,Unlimited voice,189,28,0,2,10% future hike,10,208,7.43,104.0
+Jio,Entry 2GB total,Unlimited voice,189,28,0,2,15% future hike,15,217,7.75,108.5
+Jio,Entry 2GB total,Unlimited voice,189,28,0,2,20% future hike,20,227,8.11,113.5
+Jio,Entry 2GB total,Unlimited voice,189,28,0,2,25% future hike,25,236,8.43,118.0
+Jio,1GB/day monthly,Daily data,249,28,1,28,Current,0,249,8.89,8.89
+Jio,1GB/day monthly,Daily data,249,28,1,28,10% future hike,10,274,9.79,9.79
+Jio,1GB/day monthly,Daily data,249,28,1,28,15% future hike,15,286,10.21,10.21
+Jio,1GB/day monthly,Daily data,249,28,1,28,20% future hike,20,299,10.68,10.68
+Jio,1GB/day monthly,Daily data,249,28,1,28,25% future hike,25,311,11.11,11.11
+Jio,1.5GB/day monthly,Daily data,299,28,1.5,42,Current,0,299,10.68,7.12
+Jio,1.5GB/day monthly,Daily data,299,28,1.5,42,10% future hike,10,329,11.75,7.83
+Jio,1.5GB/day monthly,Daily data,299,28,1.5,42,15% future hike,15,344,12.29,8.19
+Jio,1.5GB/day monthly,Daily data,299,28,1.5,42,20% future hike,20,359,12.82,8.55
+Jio,1.5GB/day monthly,Daily data,299,28,1.5,42,25% future hike,25,374,13.36,8.9
+Jio,2GB/day monthly,Daily data,349,28,2,56,Current,0,349,12.46,6.23
+Jio,2GB/day monthly,Daily data,349,28,2,56,10% future hike,10,384,13.71,6.86
+Jio,2GB/day monthly,Daily data,349,28,2,56,15% future hike,15,401,14.32,7.16
+Jio,2GB/day monthly,Daily data,349,28,2,56,20% future hike,20,419,14.96,7.48
+Jio,2GB/day monthly,Daily data,349,28,2,56,25% future hike,25,436,15.57,7.79
+Airtel,Entry 2GB total,Unlimited voice,199,28,0,2,Current,0,199,7.11,99.5
+Airtel,Entry 2GB total,Unlimited voice,199,28,0,2,10% future hike,10,219,7.82,109.5
+Airtel,Entry 2GB total,Unlimited voice,199,28,0,2,15% future hike,15,229,8.18,114.5
+Airtel,Entry 2GB total,Unlimited voice,199,28,0,2,20% future hike,20,239,8.54,119.5
+Airtel,Entry 2GB total,Unlimited voice,199,28,0,2,25% future hike,25,249,8.89,124.5
+Airtel,1GB/day monthly,Daily data,299,28,1,28,Current,0,299,10.68,10.68
+Airtel,1GB/day monthly,Daily data,299,28,1,28,10% future hike,10,329,11.75,11.75
+Airtel,1GB/day monthly,Daily data,299,28,1,28,15% future hike,15,344,12.29,12.29
+Airtel,1GB/day monthly,Daily data,299,28,1,28,20% future hike,20,359,12.82,12.82
+Airtel,1GB/day monthly,Daily data,299,28,1,28,25% future hike,25,374,13.36,13.36
+Airtel,1.5GB/day monthly,Daily data,349,28,1.5,42,Current,0,349,12.46,8.31
+Airtel,1.5GB/day monthly,Daily data,349,28,1.5,42,10% future hike,10,384,13.71,9.14
+Airtel,1.5GB/day monthly,Daily data,349,28,1.5,42,15% future hike,15,401,14.32,9.55
+Airtel,1.5GB/day monthly,Daily data,349,28,1.5,42,20% future hike,20,419,14.96,9.98
+Airtel,1.5GB/day monthly,Daily data,349,28,1.5,42,25% future hike,25,436,15.57,10.38
+Airtel,2.5GB/day monthly,Daily data,409,28,2.5,70,Current,0,409,14.61,5.84
+Airtel,2.5GB/day monthly,Daily data,409,28,2.5,70,10% future hike,10,450,16.07,6.43
+Airtel,2.5GB/day monthly,Daily data,409,28,2.5,70,15% future hike,15,470,16.79,6.71
+Airtel,2.5GB/day monthly,Daily data,409,28,2.5,70,20% future hike,20,491,17.54,7.01
+Airtel,2.5GB/day monthly,Daily data,409,28,2.5,70,25% future hike,25,511,18.25,7.3
+Vi,Entry 2GB total,Unlimited voice,199,28,0,2,Current,0,199,7.11,99.5
+Vi,Entry 2GB total,Unlimited voice,199,28,0,2,10% future hike,10,219,7.82,109.5
+Vi,Entry 2GB total,Unlimited voice,199,28,0,2,15% future hike,15,229,8.18,114.5
+Vi,Entry 2GB total,Unlimited voice,199,28,0,2,20% future hike,20,239,8.54,119.5
+Vi,Entry 2GB total,Unlimited voice,199,28,0,2,25% future hike,25,249,8.89,124.5
+Vi,1GB/day monthly,Daily data,299,28,1,28,Current,0,299,10.68,10.68
+Vi,1GB/day monthly,Daily data,299,28,1,28,10% future hike,10,329,11.75,11.75
+Vi,1GB/day monthly,Daily data,299,28,1,28,15% future hike,15,344,12.29,12.29
+Vi,1GB/day monthly,Daily data,299,28,1,28,20% future hike,20,359,12.82,12.82
+Vi,1GB/day monthly,Daily data,299,28,1,28,25% future hike,25,374,13.36,13.36
+Vi,1.5GB/day monthly,Daily data,349,28,1.5,42,Current,0,349,12.46,8.31
+Vi,1.5GB/day monthly,Daily data,349,28,1.5,42,10% future hike,10,384,13.71,9.14
+Vi,1.5GB/day monthly,Daily data,349,28,1.5,42,15% future hike,15,401,14.32,9.55
+Vi,1.5GB/day monthly,Daily data,349,28,1.5,42,20% future hike,20,419,14.96,9.98
+Vi,1.5GB/day monthly,Daily data,349,28,1.5,42,25% future hike,25,436,15.57,10.38
+Vi,2GB/day 30-day,Daily data,379,30,2,60,Current,0,379,12.63,6.32
+Vi,2GB/day 30-day,Daily data,379,30,2,60,10% future hike,10,417,13.9,6.95
+Vi,2GB/day 30-day,Daily data,379,30,2,60,15% future hike,15,436,14.53,7.27
+Vi,2GB/day 30-day,Daily data,379,30,2,60,20% future hike,20,455,15.17,7.58
+Vi,2GB/day 30-day,Daily data,379,30,2,60,25% future hike,25,474,15.8,7.9
+BSNL,₹199 2GB/day 28-day,Daily data,199,28,2,56,Current,0,199,7.11,3.55
+BSNL,₹199 2GB/day 28-day,Daily data,199,28,2,56,10% future hike,10,219,7.82,3.91
+BSNL,₹199 2GB/day 28-day,Daily data,199,28,2,56,15% future hike,15,229,8.18,4.09
+BSNL,₹199 2GB/day 28-day,Daily data,199,28,2,56,20% future hike,20,239,8.54,4.27
+BSNL,₹199 2GB/day 28-day,Daily data,199,28,2,56,25% future hike,25,249,8.89,4.45

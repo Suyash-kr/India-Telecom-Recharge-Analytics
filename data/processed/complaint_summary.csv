@@ -1,0 +1,18 @@
+operator,issue_type,complaint_count
+Airtel,High price,3
+Airtel,Incoming blocked,1
+Airtel,Network issue,2
+Airtel,Validity pressure,1
+BSNL,Data exhausted,1
+BSNL,High price,2
+BSNL,Incoming blocked,1
+BSNL,Network issue,4
+BSNL,Plan confusion,1
+Jio,Data exhausted,1
+Jio,High price,3
+Jio,Incoming blocked,2
+Jio,Network issue,1
+Vi,Data exhausted,2
+Vi,Incoming blocked,1
+Vi,Plan confusion,2
+Vi,Validity pressure,2
